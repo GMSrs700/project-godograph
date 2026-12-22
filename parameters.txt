@@ -1,0 +1,4 @@
+profile_length = 600
+layers_count = 3
+glubina = 20, 50, 90
+velocities = 1500, 2500, 4000, 6000
