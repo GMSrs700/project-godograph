@@ -35,7 +35,6 @@ def read_parameters(filename):
 
     return L, n_layers, glubina, h, velocities
 
-
 def calc_head_waves(n_layers, h, v):
     waves = []
 
@@ -74,7 +73,6 @@ def add_checkboxes(fig, groups):
 
     cb.on_clicked(toggle)
     widgets.append(cb)
-
 
 def plot_hodographs(L, v, waves):
     n_points = 1000
@@ -130,7 +128,6 @@ def plot_hodographs(L, v, waves):
     ax.legend(loc='upper left')
 
     add_checkboxes(fig, groups)
-
 
 def plot_rays(L, glubina, h, waves):
     fig, ax = plt.subplots(figsize=(11, 5.5))
@@ -192,7 +189,6 @@ def plot_rays(L, glubina, h, waves):
 
     if groups:
         add_checkboxes(fig, groups)
-
 
 L, n_layers, glubina, h, v = read_parameters('parameters.txt')
 waves = calc_head_waves(n_layers, h, v)
